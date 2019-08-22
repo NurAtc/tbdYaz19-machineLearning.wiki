@@ -14,8 +14,8 @@ Kursta kullanılacak yazılımlar ve kütüphaneler şu şekilde olacak:
 * İkinci _environment_'ta ise şunlar olmalı:
     * Tensorflow (ekran kartı varsa ve NVIDIA yüklüyse Tensorflow-GPU)
     * Keras
-    * Keras
-    * Keras
-    * Keras
-    * Keras
+    * Pandas
+    * OpenCV
+    * Jupyter notebook
+    * scikit-learn
 
