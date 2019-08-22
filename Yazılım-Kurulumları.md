@@ -76,4 +76,17 @@ conda install paket_adi1 paket_adi2 ..
 ```
 
 
-### Birinci Ortam İçin Gerekli Yazılımların Kurulumu
+### İkinci Ortam İçin Gerekli Yazılımların Kurulumu
+Öncelikle eğer pasifse, tbd-env2 ortamını etkinleştirin. Ardından yukarıda listelediğimiz gerekli yazılımları kurmaya  pandas, Jupyter notebook ve scikit-learn paketlerinden başlayalım. Bunun için şu komutu verin:
+```
+conda install pandas jupyter scikit-learn
+```
+Ardından OpenCV, Tensorflow ve Keras paketlerini kurmaya başlayalım.
+OpenCV paketini kurmak için çalıştıracağımız komut:
+```
+conda install -c conda-forge opencv
+```
+Tensorflow ve Keras paketlerini kurmak için çalıştıracağımız komut:
+```
+conda install -c conda-forge tensorflow keras
+```
