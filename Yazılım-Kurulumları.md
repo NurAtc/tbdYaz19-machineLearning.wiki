@@ -23,3 +23,5 @@ Kursta kullanılacak yazılımlar ve kütüphaneler şu şekilde olacak:
 
 ### Miniconda 3.7
 Miniconda 3.7 indirmek için [buradaki](https://docs.conda.io/en/latest/miniconda.html) bağlantıyı kullanabilirsiniz.
+### Miniconda Ortamı Oluşturma
+Varsayılan Miniconda ortamını (environment) kullanmak yerine, kurs için ayrı bir ortam oluşturacağız. Öncelikle yüklü ortamları kontrol edelim:
