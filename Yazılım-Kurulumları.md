@@ -21,9 +21,11 @@ Kursta kullanılacak yazılımlar ve kütüphaneler şu şekilde olacak:
 
 
 
+
 ### Miniconda 3.7
 Miniconda 3.7 indirmek için [buradaki](https://docs.conda.io/en/latest/miniconda.html) bağlantıyı kullanabilirsiniz.
 Kurulumunu yaptıktan sonra Anaconda Prompt (Miniconda3)'yı çalıştıralım.
+
 ### Miniconda Ortamı Oluşturma
 Varsayılan Miniconda ortamını (environment) kullanmak yerine, kurs için ayrı iki ortam oluşturacağız. Öncelikle yüklü ortamları kontrol edelim:
 ```
@@ -61,6 +63,8 @@ Ortamdan çıkmak için şu komutu kullanabilirsiniz:
 conda deactivate
 ```
 #### Aynı şekilde ikinci bir ortam oluşturalım. Bu ortama **'tbd-env2'** adını verebiliriz.
+
+
 ### Birinci Ortam İçin Gerekli Yazılımların Kurulumu
 Öncelikle eğer pasifse, tbd-env1 ortamını etkinleştirin. Bu ortam için yukarıda listelediğimiz gerekli yazılımları kurmak için, aşağıdaki komutu her bir paket için sırayla kullanabiliriz: 
 ```
@@ -70,3 +74,5 @@ Veya birden fazla paket kurulumu için aşağıdaki komutu kullanabiliriz:
 ```
 conda install paket_adi1 paket_adi2 ..
 ```
+
+### Birinci Ortam İçin Gerekli Yazılımların Kurulumu
