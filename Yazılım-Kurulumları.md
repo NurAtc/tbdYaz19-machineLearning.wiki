@@ -67,7 +67,7 @@ conda deactivate
 
 
 ### Birinci Ortam İçin Gerekli Yazılımların Kurulumu
-Öncelikle eğer pasifse, tbd-env1 ortamını etkinleştirin. Bu ortam için yukarıda listelediğimiz gerekli yazılımları kurmak için, aşağıdaki komutu her bir paket için sırayla kullanabiliriz: 
+Öncelikle eğer pasifse, tbd-env1 ortamını etkinleştirin. Yukarıda listelediğimiz bu ortamda gerekli yazılımları kurmak için, aşağıdaki komutu her bir paket için sırayla kullanabiliriz: 
 ```
 conda install paket_adi (Örn. conda install jupyter)
 ```
