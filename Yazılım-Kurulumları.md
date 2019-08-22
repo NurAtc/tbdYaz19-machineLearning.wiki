@@ -75,4 +75,5 @@ Veya birden fazla paket kurulumu için aşağıdaki komutu kullanabiliriz:
 conda install paket_adi1 paket_adi2 ..
 ```
 
+
 ### Birinci Ortam İçin Gerekli Yazılımların Kurulumu
