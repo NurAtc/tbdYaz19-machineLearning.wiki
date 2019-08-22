@@ -11,4 +11,11 @@ Kursta kullanılacak yazılımlar ve kütüphaneler şu şekilde olacak:
      * xgboost
      * Jupyter notebook
 
-  
+* İkinci _environment_'ta ise şunlar olmalı:
+    * Tensorflow (ekran kartı varsa ve NVIDIA yüklüyse Tensorflow-GPU)
+    * Keras
+    * Keras
+    * Keras
+    * Keras
+    * Keras
+
