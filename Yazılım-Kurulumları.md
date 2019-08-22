@@ -71,7 +71,7 @@ conda deactivate
 ```
 conda install paket_adi (Örn. conda install jupyter)
 ```
-Veya birden fazla paket kurulumu için aşağıdaki komutu kullanabiliriz:
+Veya aynı anda birden fazla paket kurulumu için aşağıdaki komutu kullanabiliriz:
 ```
 conda install paket_adi1 paket_adi2 ..
 ```
@@ -81,7 +81,7 @@ conda list
 ```
 
 ### İkinci Ortam İçin Gerekli Yazılımların Kurulumu
-Öncelikle eğer pasifse, tbd-env2 ortamını etkinleştirin. Ardından yukarıda listelediğimiz gerekli yazılımları kurmaya  pandas, Jupyter notebook ve scikit-learn paketlerinden başlayalım. Bunun için şu komutu verin:
+Öncelikle eğer pasifse, **tbd-env2** ortamını etkinleştirin. Ardından yukarıda listelediğimiz gerekli yazılımları kurmaya  pandas, Jupyter notebook ve scikit-learn paketlerinden başlayalım. Bunun için şu komutu verin:
 ```
 conda install pandas jupyter scikit-learn
 ```
