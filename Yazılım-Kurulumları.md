@@ -19,3 +19,6 @@ Kursta kullanılacak yazılımlar ve kütüphaneler şu şekilde olacak:
     * Jupyter notebook
     * scikit-learn
 
+
+
+### Miniconda 3.7
