@@ -57,7 +57,7 @@ tbd-env1                 C:\Users\nur\Miniconda3\envs\tbd-env1
 ```
 conda activate tbd-env1
 ```
-Bunu yaptıktan sonra prompt girdisinin hemen başında (tbd-env1) yazacaktır. conda env list komutunu tekrar verirseniz, bu sefer yıldız tbd-env1 ortamının sağında olacaktır.
+Bunu yaptıktan sonra prompt girdisinin hemen başında **(tbd-env1)** yazacaktır. **conda env list** komutunu tekrar verirseniz, bu sefer yıldız **tbd-env1** ortamının sağında olacaktır.
 
 Ortamdan çıkmak için şu komutu kullanabilirsiniz:
 ```
