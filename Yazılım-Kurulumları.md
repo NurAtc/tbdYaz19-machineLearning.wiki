@@ -67,7 +67,7 @@ conda deactivate
 
 
 ### Birinci Ortam İçin Gerekli Yazılımların Kurulumu
-Öncelikle eğer pasifse, **tbd-env1** ortamını etkinleştirin. Yukarıda listelediğimiz bu ortamda gerekli yazılımları kurmak için, aşağıdaki komutu her bir paket için sırayla kullanabiliriz: 
+Öncelikle eğer pasifse, **tbd-env1** ortamını etkinleştirin. Yukarıda listelediğimiz, bu ortamda gerekli paketleri kurmak için, aşağıdaki komutu her bir paket için sırayla kullanabiliriz: 
 ```
 conda install paket_adi (Örn. conda install jupyter)
 ```
@@ -81,7 +81,7 @@ conda list
 ```
 
 ### İkinci Ortam İçin Gerekli Yazılımların Kurulumu
-Öncelikle eğer pasifse, **tbd-env2** ortamını etkinleştirin. Ardından yukarıda listelediğimiz gerekli yazılımları kurmaya  pandas, Jupyter notebook ve scikit-learn paketlerinden başlayalım. Bunun için şu komutu verin:
+Öncelikle eğer pasifse, **tbd-env2** ortamını etkinleştirin. Yukarıda listelediğimiz, bu ortamda gerekli paketleri kurmaya  pandas, Jupyter notebook ve scikit-learn paketlerinden başlayalım. Bunun için şu komutu verin:
 ```
 conda install pandas jupyter scikit-learn
 ```
