@@ -26,7 +26,6 @@ Miniconda 3.7 indirmek için [buradaki](https://docs.conda.io/en/latest/minicond
 Kurulumunu yaptıktan sonra Anaconda Prompt (Miniconda3)'yı çalıştıralım.
 ### Miniconda Ortamı Oluşturma
 Varsayılan Miniconda ortamını (environment) kullanmak yerine, kurs için ayrı bir ortam oluşturacağız. Öncelikle yüklü ortamları kontrol edelim:
-
 ```
 conda env list
 ```
@@ -35,4 +34,19 @@ conda env list
 # conda environments:
 #
 base                  *  C:\Users\nur\Miniconda3
+```
+Ardından yeni ve birinci ortamımızı oluşturalım:
+```
+conda create --name tbd-envl --clone base
+```
+Gerekli indirmeler yapıldıktan sonra, ortamın kurulup kurulmadığını kontrol edelim:
+```
+conda env list
+```
+Örnek çıktı:
+```
+# conda environments:
+#
+base                  *  C:\Users\nur\Miniconda3
+tbd-env1                 C:\Users\nur\Miniconda3\envs\tbd-env1
 ```
