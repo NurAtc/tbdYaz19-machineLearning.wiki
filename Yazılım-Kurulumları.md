@@ -3,4 +3,12 @@ Kursta kullanılacak yazılımlar ve kütüphaneler şu şekilde olacak:
   [Miniconda](https://docs.conda.io/en/latest/miniconda.html) indirebilirsiniz.
   **Ancak Python 3.\* için olması gerekli.**
 * En az iki tane birbirinden bağımsız _environment_ gerekli olacak. Birincisinin içerisinde aşağıda sıralanan package'ler olmalı (ML):
+     * Pandas
+     * Numpy
+     * Scipy
+     * scikit-learn
+     * statsmodels
+     * xgboost
+     * Jupyter notebook
+
   
