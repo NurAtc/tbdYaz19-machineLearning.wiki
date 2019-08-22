@@ -1,3 +1,3 @@
 Kursta kullanılacak yazılımlar ve kütüphaneler şu şekilde olacak:
 * Package manager olarak conda kullanılacak. 
-  Miniconda indirebilirsiniz.
+  [Miniconda](docs.conda.io/en/latest/miniconda.html) indirebilirsiniz.
