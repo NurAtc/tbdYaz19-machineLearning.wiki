@@ -22,3 +22,4 @@ Kursta kullanılacak yazılımlar ve kütüphaneler şu şekilde olacak:
 
 
 ### Miniconda 3.7
+[Miniconda](https://docs.conda.io/en/latest/miniconda.html) 3.7 indirmek için bağlantıyı kullanabilirsiniz.
