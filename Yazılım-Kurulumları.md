@@ -61,3 +61,12 @@ Ortamdan çıkmak için şu komutu kullanabilirsiniz:
 conda deactivate
 ```
 #### Aynı şekilde ikinci bir ortam oluşturalım. Bu ortama **'tbd-env2'** adını verebiliriz.
+### Birinci Ortam İçin Gerekli Yazılımların Kurulumu
+Öncelikle eğer pasifse, tbd-env1 ortamını etkinleştirin. Bu ortam için yukarıda listelediğimiz gerekli yazılımları kurmak için, aşağıdaki komutu her bir paket için sırayla kullanabiliriz: 
+```
+conda install paket_adi (Örn. conda install jupyter)
+```
+Veya birden fazla paket kurulumu için aşağıdaki komutu kullanabiliriz:
+```
+conda install paket_adi1 paket_adi2 ..
+```
