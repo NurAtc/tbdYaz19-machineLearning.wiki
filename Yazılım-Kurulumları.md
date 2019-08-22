@@ -27,4 +27,12 @@ Kurulumunu yaptıktan sonra Anaconda Prompt (Miniconda3)'yı çalıştıralım.
 ### Miniconda Ortamı Oluşturma
 Varsayılan Miniconda ortamını (environment) kullanmak yerine, kurs için ayrı bir ortam oluşturacağız. Öncelikle yüklü ortamları kontrol edelim:
 
-`conda env list`
+```
+conda env list
+```
+Örnek çıktı:
+```
+# conda environments:
+#
+base                  *  C:\Users\nur\Miniconda3
+```
