@@ -31,6 +31,29 @@ Kursta kullanılacak yazılımlar ve kütüphaneler şu şekilde olacak:
 **Windows:** Kurulumunu yaptıktan sonra Anaconda Prompt (Miniconda3)'yı çalıştıralım.
 
 **GNU/Linux ve macOS:** Dosyanın bulunduğu klasörde terminal açalım ve kurulumu gerçekleştirelim (Örnek GNU/Linux ile, macOS kullanıyorsanız dosya adını değiştirin.):
+```
+$ chmod +x Miniconda3-latest-Linux-x86_64.sh
+$ ./Miniconda3-latest-Linux-x86_64.sh
+```
+Son olarak kullandığınız kabuk (shell) yazılımının ayar dosyasına, Miniconda çalıştırılabilir dosyalarının klasörünü PATH değişkenine ekleyen satırı yazmamız gerekecek. Klasörün "~/miniconda3/bin" yolunda olduğunu varsayıyorum, yoksa klasörün tam yolunu yazmanız lazım.
+
+Bash için:
+```
+$ echo 'export PATH=$PATH:~/miniconda3/bin' >> ~/.bashrc
+```
+Zsh için:
+```
+$ echo 'export PATH=$PATH:~/miniconda3/bin' >> ~/.zshrc
+```
+Hangi kabuğu kullandığınızı bilmiyorsanız şu komutla öğrenin:
+```
+$ echo $SHELL
+```
+Ardından terminali yeniden başlatın. Eğer aşağıdaki komutla, sürüm çıktısını alıyorsanız, Miniconda düzgünce kurulmuş demektir.
+```
+$ conda --version
+```
+Örnek çıktı -> conda 4.7.10
 
 ### Miniconda Ortamı Oluşturma
 Varsayılan Miniconda ortamını (environment) kullanmak yerine, kurs için ayrı iki ortam oluşturacağız. Öncelikle yüklü ortamları kontrol edelim:
