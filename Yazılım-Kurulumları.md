@@ -120,8 +120,9 @@ OpenCV paketini kurmak için çalıştıracağımız komut:
 conda install -c conda-forge opencv
 ```
 Tensorflow ve Keras paketlerini kurmak için çalıştıracağımız komut:
+(Tensorflow, Keras'ın dependency'si olduğu için yüklenecektir, bu sebeple onu yazmadık.)
 ```
-conda install -c conda-forge tensorflow keras
+conda install keras
 ```
 Paketlerin kurulup kurulmadığını kontrol etmek için şu komutu verin:
 ```
