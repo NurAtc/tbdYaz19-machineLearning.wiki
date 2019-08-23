@@ -23,8 +23,14 @@ Kursta kullanılacak yazılımlar ve kütüphaneler şu şekilde olacak:
 
 
 ### Miniconda 3.7
-Miniconda 3.7 indirmek için [buradaki](https://docs.conda.io/en/latest/miniconda.html) bağlantıyı kullanabilirsiniz.
-Kurulumunu yaptıktan sonra Anaconda Prompt (Miniconda3)'yı çalıştıralım.
+İndirmek için aşağıdaki bağlantıyı kullanabilirsiniz.
+* [GNU/Linux](https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh)
+* [Windows](https://repo.anaconda.com/miniconda/Miniconda3-latest-Windows-x86_64.exe)
+* [macOS](https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.sh)
+
+**Windows:** Kurulumunu yaptıktan sonra Anaconda Prompt (Miniconda3)'yı çalıştıralım.
+
+**GNU/Linux ve macOS:** Dosyanın bulunduğu klasörde terminal açalım ve kurulumu gerçekleştirelim (Örnek GNU/Linux ile, macOS kullanıyorsanız dosya adını değiştirin.):
 
 ### Miniconda Ortamı Oluşturma
 Varsayılan Miniconda ortamını (environment) kullanmak yerine, kurs için ayrı iki ortam oluşturacağız. Öncelikle yüklü ortamları kontrol edelim:
