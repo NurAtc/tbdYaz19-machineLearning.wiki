@@ -30,7 +30,7 @@ Kursta kullanılacak yazılımlar ve kütüphaneler şu şekilde olacak:
 
 **Windows:** Kurulumunu yaptıktan sonra Anaconda Prompt (Miniconda3)'yı çalıştıralım.
 
-**GNU/Linux ve macOS:** Dosyanın bulunduğu klasörde terminal açalım ve kurulumu gerçekleştirelim (Örnek GNU/Linux ile, macOS kullanıyorsanız dosya adını değiştirin.):
+**GNU/Linux ve macOS:** Dosyanın bulunduğu klasörde terminal açalım ve kurulumu gerçekleştirelim (Bu örnek GNU/Linux ile, eğer macOS kullanıyorsanız dosya adını değiştirin.):
 ```
 $ chmod +x Miniconda3-latest-Linux-x86_64.sh
 $ ./Miniconda3-latest-Linux-x86_64.sh
@@ -68,7 +68,7 @@ base                  *  C:\Users\nur\Miniconda3
 ```
 Ardından yeni ve birinci ortamımızı oluşturalım:
 ```
-conda create --name tbd-envl --clone base
+conda create --name tbd-env1 --clone base
 ```
 Gerekli indirmeler yapıldıktan sonra, ortamın kurulup kurulmadığını kontrol edelim:
 ```
