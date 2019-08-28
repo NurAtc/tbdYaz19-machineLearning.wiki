@@ -70,7 +70,7 @@ Ardından yeni ve birinci ortamımızı oluşturalım:
 ```
 conda create --name tbd-env1 --clone base
 ```
-Gerekli indirmeler yapıldıktan sonra, ortamın kurulup kurulmadığını kontrol edelim:
+Gerekli indirmeler yapıldıktan sonra ortamın kurulup kurulmadığını kontrol edelim:
 ```
 conda env list
 ```
@@ -82,7 +82,7 @@ base                  *  C:\Users\nur\Miniconda3
 tbd-env1                 C:\Users\nur\Miniconda3\envs\tbd-env1
 ```
 **base** ortamının sağındaki yıldız (asteriks) işareti, bu ortamın şu anda etkin olduğunu belirtiyor. 
-**tbd-env1** ortamına geçiş yapmak, yani bu ortamı etkinleştirmek, için şu komutu verin:
+**tbd-env1** ortamına geçiş yapmak, yani bu ortamı etkinleştirmek için şu komutu verin:
 ```
 conda activate tbd-env1
 ```
